@@ -1,6 +1,7 @@
 {
   "name": "multiplayer-travel-agent",
   "private": true,
+  "packageManager": "npm@10.2.4",
   "scripts": {
     "build": "turbo run build",
     "dev": "turbo run dev",
@@ -16,16 +17,9 @@
   "engines": {
     "node": ">=18"
   },
-  "devEngines": {
-    "packageManager": {
-      "name": "bun",
-      "version": "1.3.14"
-    }
-  },
+
   "workspaces": [
     "apps/*",
-    "packages/*",
-    "frontend",
-    "backend"
+    "packages/*"
   ]
 }
